@@ -1,0 +1,70 @@
+{
+  "data_note": "Synthetic data only, generated locally with a fixed seed. No real retailer, customer or transaction data.",
+  "period": "2025-01 to 2025-12",
+  "total_orders": 30600,
+  "completed_orders": 28748,
+  "returned_orders": 1852,
+  "total_net_revenue_gbp": 2836121.16,
+  "total_gross_profit_gbp": 916880.61,
+  "gross_margin_pct": 32.33,
+  "average_order_value_gbp": 98.65,
+  "returns_rate_pct": 6.05,
+  "peak_month": "2025-12",
+  "peak_month_net_revenue_gbp": 304376.39,
+  "latest_month": "2025-12",
+  "latest_month_net_revenue_gbp": 304376.39,
+  "latest_month_revenue_mom_change_pct": 8.73,
+  "top_category": "Electronics",
+  "top_category_net_revenue_gbp": 1223305.34,
+  "top_region": "London",
+  "top_region_net_revenue_gbp": 768180.55,
+  "data_quality_checks_passed": 9,
+  "data_quality_checks_total": 9,
+  "data_quality_checks": [
+    {
+      "check": "no_missing_values",
+      "passed": true,
+      "detail": "0 missing cells"
+    },
+    {
+      "check": "unique_order_ids",
+      "passed": true,
+      "detail": "30600 unique ids for 30600 rows"
+    },
+    {
+      "check": "positive_units_and_prices",
+      "passed": true,
+      "detail": "units, unit_price and unit_cost all above zero"
+    },
+    {
+      "check": "discount_rate_in_range",
+      "passed": true,
+      "detail": "discount_rate range 0.0000 to 0.3173"
+    },
+    {
+      "check": "returned_flag_is_binary",
+      "passed": true,
+      "detail": "returned values [0, 1]"
+    },
+    {
+      "check": "valid_order_dates",
+      "passed": true,
+      "detail": "0 unparseable dates"
+    },
+    {
+      "check": "twelve_months_present",
+      "passed": true,
+      "detail": "12 monthly rows in KPI summary"
+    },
+    {
+      "check": "sql_reconciles_to_pandas",
+      "passed": true,
+      "detail": "SQL total 2,836,121.16 GBP vs pandas total 2,836,121.18 GBP (monthly rounding only)"
+    },
+    {
+      "check": "monthly_orders_reconcile",
+      "passed": true,
+      "detail": "monthly orders sum to 30600 for 30600 source rows"
+    }
+  ]
+}

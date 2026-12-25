@@ -1,0 +1,7 @@
+segment,orders,net_revenue_gbp,gross_margin_pct,average_order_value_gbp,returns_rate_pct
+London,8268,768180.55,32.27,98.7,5.87
+South East,6317,585690.58,32.52,98.95,6.3
+Midlands,5596,527820.76,32.27,100.23,5.9
+North,5745,526458.63,32.33,97.67,6.18
+Scotland,2788,258369.23,32.05,99.11,6.49
+Wales,1886,169601.43,32.51,95.12,5.46
